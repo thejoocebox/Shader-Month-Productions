@@ -1,15 +1,29 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 88333664,
-  "asset_count": 60,
-  "file_count": 18,
+  "asset_size_bytes": 93346399,
+  "asset_count": 67,
+  "file_count": 20,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:89d0521b1205f067d6a520cd14961052aecf490053c75a7a506a85fc880f5c42"
+      "hash": "SHA256:1a9c34c7aa1d8eb42267b3a15d4bd99956f679c99ae7be8b6b9dfd3c45e82679"
     }
   ],
   "catalogs": [
+    {
+      "path": "Characters",
+      "uuids": [
+        "c8211589-62b6-46d4-a0f3-e597188cd1dd"
+      ],
+      "simple_name": "Characters"
+    },
+    {
+      "path": "Characters/Frog",
+      "uuids": [
+        "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
+      ],
+      "simple_name": "Characters-Frog"
+    },
     {
       "path": "Meshes",
       "uuids": [

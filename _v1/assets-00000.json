@@ -1,6 +1,6 @@
 {
-  "asset_count": 60,
-  "file_count": 18,
+  "asset_count": 67,
+  "file_count": 20,
   "assets": [
     {
       "name": "Frog_BreakerBox",
@@ -315,6 +315,35 @@
               0.5112776160240173,
               0.5112776160240173,
               0.9818896055221558
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_ShittyCamera",
+      "id_type": "OBJECT",
+      "files": [
+        "Frog_ShittyCamera.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_ShittyCamera_thumbnails/Object/frog_shittycamera.webp",
+        "hash": "SHA256:64365952a1e8c888b302c5ff7477f96f46f7acd64ab66d84233468332e5cac49"
+      },
+      "meta": {
+        "catalog_id": "6728b6a1-196d-4638-9a7f-7a9c714a4f6b",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              1.8977587223052979,
+              1.3783303499221802,
+              1.8659844398498535
             ],
             "itemtype": "IDP_FLOAT"
           }
@@ -1741,6 +1770,188 @@
           }
         ]
       }
+    },
+    {
+      "name": "FrogRig",
+      "id_type": "COLLECTION",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "SNRPJ_Frog_Rigv03_thumbnails/Collection/frogrig.webp",
+        "hash": "SHA256:deabc3df5eb407bf0c8462d7c4bc0c38777b26b6effc79015ea48dc02cba637f"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
+      }
+    },
+    {
+      "name": "Toon shader 2D effect",
+      "id_type": "MATERIAL",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "SNRPJ_Frog_Rigv03_thumbnails/Material/toon-shader-2d-effect.webp",
+        "hash": "SHA256:793535311c027ff677596a30396b1efe0a66344ebf8905f9910581d5ef6f8c86"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
+        "tags": [
+          "2D",
+          "toon",
+          "eevee",
+          "cycles",
+          "ghibli",
+          "fornite",
+          "id:0c487961-bc03-4386-b2f3-cae40f16931e",
+          "asset_type:material",
+          "source_app_version:4.2.0",
+          "material_style:realistic",
+          "engine:cycles"
+        ],
+        "author": "Manueh3D 3D",
+        "description": "A toon shader that give to the model a 2D look",
+        "license": "royalty_free"
+      }
+    },
+    {
+      "name": "Smooth by Angle",
+      "id_type": "NODETREE",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.001",
+      "id_type": "NODETREE",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.002",
+      "id_type": "NODETREE",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.003",
+      "id_type": "NODETREE",
+      "files": [
+        "SNRPJ_Frog_Rigv03.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          }
+        ]
+      }
     }
   ],
   "files": [
@@ -1811,6 +2022,12 @@
       "blender_version": "5.2.45"
     },
     {
+      "path": "Frog_ShittyCamera.blend",
+      "size_in_bytes": 1613936,
+      "hash": "SHA256:44bd95a543b63cd0678d7ce58cceb95b9852fc1cc0cc83b36a926ac2949e77b1",
+      "blender_version": "5.2.45"
+    },
+    {
       "path": "Frog_Wall_BaseFrame.blend",
       "size_in_bytes": 29959031,
       "hash": "SHA256:2a2d16cf48f46bc731e2c78665ba9b1bd6e8d5064094e5c43ef4295e93bbc6b3",
@@ -1836,8 +2053,8 @@
     },
     {
       "path": "NONFrog_Ships_Kitbash.blend",
-      "size_in_bytes": 9433332,
-      "hash": "SHA256:5ccee6a5bebdc2ba8cbdc1ba13eac8bc406225342b0396918541c04032eb1a5c",
+      "size_in_bytes": 9433648,
+      "hash": "SHA256:87b629abf29ea973431772f25e1b0fc55afdc43f704d8b6e23cf7e60cb2c90db",
       "blender_version": "5.2.45"
     },
     {
@@ -1851,6 +2068,12 @@
       "size_in_bytes": 13617474,
       "hash": "SHA256:2386acde9d784d8bebd13594f6a4c42480cd120b10578b4f2141d14dfd288bb8",
       "blender_version": "5.2.44"
+    },
+    {
+      "path": "SNRPJ_Frog_Rigv03.blend",
+      "size_in_bytes": 3398483,
+      "hash": "SHA256:9b58058f37bad888db4bc75b6fe5d661a9750c0a3a745a4e92daa71cfd4547b2",
+      "blender_version": "5.2.45"
     }
   ]
 }
