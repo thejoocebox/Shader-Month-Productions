@@ -1782,7 +1782,7 @@
       },
       "thumbnail": {
         "url": "SNRPJ_Frog_Rigv03_thumbnails/Collection/frogrig.webp",
-        "hash": "SHA256:deabc3df5eb407bf0c8462d7c4bc0c38777b26b6effc79015ea48dc02cba637f"
+        "hash": "SHA256:2c266604bef80fec335c1accd6161e5ef321ad356ba3313fc7dfd332d67d9a12"
       },
       "meta": {
         "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
@@ -2071,8 +2071,8 @@
     },
     {
       "path": "SNRPJ_Frog_Rigv03.blend",
-      "size_in_bytes": 3398483,
-      "hash": "SHA256:9b58058f37bad888db4bc75b6fe5d661a9750c0a3a745a4e92daa71cfd4547b2",
+      "size_in_bytes": 3398560,
+      "hash": "SHA256:1a5c7ae50c4b10f0d15e7c95d0e933708c1db9ce32a285b77e3a580c36c481af",
       "blender_version": "5.2.45"
     }
   ]
