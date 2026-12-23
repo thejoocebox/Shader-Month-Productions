@@ -1,5 +1,5 @@
 {
-  "asset_count": 67,
+  "asset_count": 98,
   "file_count": 20,
   "assets": [
     {
@@ -317,6 +317,2000 @@
               0.9818896055221558
             ],
             "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_cocky",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_cocky.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_default",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_default.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_defaultEyesf",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_defaulteyesf.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_disdain",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_disdain.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_exhausted",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_exhausted.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_intrigue",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_intrigue.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_scowl",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_scowl.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_scream",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_scream.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_smile",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_smile.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_squeezed",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_squeezed.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_squint",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_squint.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_tired",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_tired.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_yikes",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/expr_yikes.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Climb_Up_Wall",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/frog_climb_up_wall.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Cling_To_Wall",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/frog_cling_to_wall.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Cling_To_Wall_Turn",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/frog_cling_to_wall_turn.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Squat",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/frog_squat.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Squat_Arm_Up",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/frog_squat_arm_up.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Fist",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/left_fist.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Point",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/left_point.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Relaxed.001",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/left_relaxed001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Relaxed.002",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/left_relaxed002.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Thumb_Up",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/left_thumb_up.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Fist",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/right_fist.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Point",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/right_point.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Relaxed",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/right_relaxed.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Relaxed.001",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/right_relaxed001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Thumbs Up.001",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/right_thumbs-up001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Standard_T_Pose",
+      "id_type": "ACTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Action/standard_t_pose.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "aac605ff-f445-40ef-867f-30de5eb406a8",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "FrogRig",
+      "id_type": "COLLECTION",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Collection/frogrig.webp",
+        "hash": "SHA256:f7bebf5bd3c9ca12918dc73040a92cecce8cc9c98dc542001e3ec60dd566dab7"
+      },
+      "meta": {
+        "catalog_id": "97c8cce6-6a0e-47d8-a33e-7498502fd568"
+      }
+    },
+    {
+      "name": "Toon shader 2D effect",
+      "id_type": "MATERIAL",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Frog_Rigv05_thumbnails/Material/toon-shader-2d-effect.webp",
+        "hash": "SHA256:793535311c027ff677596a30396b1efe0a66344ebf8905f9910581d5ef6f8c86"
+      },
+      "meta": {
+        "catalog_id": "993c3a28-1248-4a65-96f7-ee7e2f774054",
+        "tags": [
+          "2D",
+          "toon",
+          "eevee",
+          "cycles",
+          "ghibli",
+          "fornite",
+          "id:0c487961-bc03-4386-b2f3-cae40f16931e",
+          "asset_type:material",
+          "source_app_version:4.2.0",
+          "material_style:realistic",
+          "engine:cycles"
+        ],
+        "author": "Manueh3D 3D",
+        "description": "A toon shader that give to the model a 2D look",
+        "license": "royalty_free"
+      }
+    },
+    {
+      "name": "Smooth by Angle",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.001",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.002",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.003",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.004",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.005",
+      "id_type": "NODETREE",
+      "files": [
+        "Frog_Rigv05.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "9e98eca8-e987-44d3-88a1-6633d0a8ad82",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -1770,188 +3764,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "FrogRig",
-      "id_type": "COLLECTION",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "thumbnail": {
-        "url": "SNRPJ_Frog_Rigv03_thumbnails/Collection/frogrig.webp",
-        "hash": "SHA256:2c266604bef80fec335c1accd6161e5ef321ad356ba3313fc7dfd332d67d9a12"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
-      }
-    },
-    {
-      "name": "Toon shader 2D effect",
-      "id_type": "MATERIAL",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "thumbnail": {
-        "url": "SNRPJ_Frog_Rigv03_thumbnails/Material/toon-shader-2d-effect.webp",
-        "hash": "SHA256:793535311c027ff677596a30396b1efe0a66344ebf8905f9910581d5ef6f8c86"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
-        "tags": [
-          "2D",
-          "toon",
-          "eevee",
-          "cycles",
-          "ghibli",
-          "fornite",
-          "id:0c487961-bc03-4386-b2f3-cae40f16931e",
-          "asset_type:material",
-          "source_app_version:4.2.0",
-          "material_style:realistic",
-          "engine:cycles"
-        ],
-        "author": "Manueh3D 3D",
-        "description": "A toon shader that give to the model a 2D look",
-        "license": "royalty_free"
-      }
-    },
-    {
-      "name": "Smooth by Angle",
-      "id_type": "NODETREE",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
-        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          },
-          {
-            "name": "geometry_node_asset_traits_flag",
-            "type": "IDP_INT",
-            "value": 2112
-          },
-          {
-            "name": "node_tool_idname",
-            "type": "IDP_STRING",
-            "value": "geometry.smooth_by_angle"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Smooth by Angle.001",
-      "id_type": "NODETREE",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
-        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          },
-          {
-            "name": "geometry_node_asset_traits_flag",
-            "type": "IDP_INT",
-            "value": 2112
-          },
-          {
-            "name": "node_tool_idname",
-            "type": "IDP_STRING",
-            "value": "geometry.smooth_by_angle"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Smooth by Angle.002",
-      "id_type": "NODETREE",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
-        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          },
-          {
-            "name": "geometry_node_asset_traits_flag",
-            "type": "IDP_INT",
-            "value": 2112
-          },
-          {
-            "name": "node_tool_idname",
-            "type": "IDP_STRING",
-            "value": "geometry.smooth_by_angle"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Smooth by Angle.003",
-      "id_type": "NODETREE",
-      "files": [
-        "SNRPJ_Frog_Rigv03.blend"
-      ],
-      "bl_versions": {
-        "min": "5.2"
-      },
-      "meta": {
-        "catalog_id": "839f580b-9f31-4e6b-8f99-c9a0181fdcf5",
-        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
-        "license": "CC0 - Public Domain",
-        "copyright": "Blender Foundation",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 3
-          },
-          {
-            "name": "geometry_node_asset_traits_flag",
-            "type": "IDP_INT",
-            "value": 2112
-          },
-          {
-            "name": "node_tool_idname",
-            "type": "IDP_STRING",
-            "value": "geometry.smooth_by_angle"
-          }
-        ]
-      }
     }
   ],
   "files": [
@@ -2022,6 +3834,12 @@
       "blender_version": "5.2.45"
     },
     {
+      "path": "Frog_Rigv05.blend",
+      "size_in_bytes": 3462666,
+      "hash": "SHA256:a6d681934ffb07808a1454d288b8c9a834518b3ab768bf99135b328f833eeaeb",
+      "blender_version": "5.2.45"
+    },
+    {
       "path": "Frog_ShittyCamera.blend",
       "size_in_bytes": 1613936,
       "hash": "SHA256:44bd95a543b63cd0678d7ce58cceb95b9852fc1cc0cc83b36a926ac2949e77b1",
@@ -2068,12 +3886,6 @@
       "size_in_bytes": 13617474,
       "hash": "SHA256:2386acde9d784d8bebd13594f6a4c42480cd120b10578b4f2141d14dfd288bb8",
       "blender_version": "5.2.44"
-    },
-    {
-      "path": "SNRPJ_Frog_Rigv03.blend",
-      "size_in_bytes": 3398560,
-      "hash": "SHA256:1a5c7ae50c4b10f0d15e7c95d0e933708c1db9ce32a285b77e3a580c36c481af",
-      "blender_version": "5.2.45"
     }
   ]
 }

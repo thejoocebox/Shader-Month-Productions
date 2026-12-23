@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 93346476,
-  "asset_count": 67,
+  "asset_size_bytes": 93410582,
+  "asset_count": 98,
   "file_count": 20,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:5ff230efeea5f9c46a4a98b52bbf67ade424f5e4bc1372870a0c37f16a8d0dc1"
+      "hash": "SHA256:63d454ec735bedb254f0a0f7634cc1f6cc75ae14e15048336a5fa73af47f1029"
     }
   ],
   "catalogs": [
@@ -20,9 +20,23 @@
     {
       "path": "Characters/Frog",
       "uuids": [
-        "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
+        "97c8cce6-6a0e-47d8-a33e-7498502fd568"
       ],
       "simple_name": "Characters-Frog"
+    },
+    {
+      "path": "Characters/FrogOld",
+      "uuids": [
+        "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
+      ],
+      "simple_name": "Characters-FrogOld"
+    },
+    {
+      "path": "Characters/PoseLibrary??",
+      "uuids": [
+        "aac605ff-f445-40ef-867f-30de5eb406a8"
+      ],
+      "simple_name": "Characters-PoseLibrary??"
     },
     {
       "path": "Meshes",
