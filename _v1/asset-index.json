@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 93410582,
-  "asset_count": 98,
-  "file_count": 20,
+  "asset_size_bytes": 133723804,
+  "asset_count": 154,
+  "file_count": 21,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:63d454ec735bedb254f0a0f7634cc1f6cc75ae14e15048336a5fa73af47f1029"
+      "hash": "SHA256:bf1f52d0f0e139efe7248f230440c134be716eed3067053e8b47449beb48c92b"
     }
   ],
   "catalogs": [
@@ -18,18 +18,25 @@
       "simple_name": "Characters"
     },
     {
-      "path": "Characters/Frog",
+      "path": "Characters/CharactersREAL",
+      "uuids": [
+        "8785899e-8f7b-4d91-9f00-594024aa6c88"
+      ],
+      "simple_name": "Characters-CharactersREAL"
+    },
+    {
+      "path": "Characters/FrogOLDIGNORE",
       "uuids": [
         "97c8cce6-6a0e-47d8-a33e-7498502fd568"
       ],
-      "simple_name": "Characters-Frog"
+      "simple_name": "Characters-FrogOLDIGNORE"
     },
     {
-      "path": "Characters/FrogOld",
+      "path": "Characters/FrogOldIGNORE",
       "uuids": [
         "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
       ],
-      "simple_name": "Characters-FrogOld"
+      "simple_name": "Characters-FrogOldIGNORE"
     },
     {
       "path": "Characters/PoseLibrary??",

@@ -1,6 +1,6 @@
 {
-  "asset_count": 98,
-  "file_count": 20,
+  "asset_count": 154,
+  "file_count": 21,
   "assets": [
     {
       "name": "Frog_BreakerBox",
@@ -3764,6 +3764,1875 @@
           }
         ]
       }
+    },
+    {
+      "name": "expr_cocky",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_cocky.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_default",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_default.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_defaultEyesf",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_defaulteyesf.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_disdain",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_disdain.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_exhausted",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_exhausted.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_intrigue",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_intrigue.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_scowl",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_scowl.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_scream",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_scream.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_smile",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_smile.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_squeezed",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_squeezed.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_squint",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_squint.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_tired",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_tired.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "expr_yikes",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/expr_yikes.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Climb_Up_Wall",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/frog_climb_up_wall.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Cling_To_Wall",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/frog_cling_to_wall.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Cling_To_Wall_Turn",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/frog_cling_to_wall_turn.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Squat",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/frog_squat.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Frog_Squat_Arm_Up",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/frog_squat_arm_up.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Fist",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/left_fist.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Point",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/left_point.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Relaxed.001",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/left_relaxed001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Relaxed.002",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/left_relaxed002.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Left_Thumb_Up",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/left_thumb_up.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_angry",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_angry.webp",
+        "hash": "SHA256:76e566c98e2d190372498589d940c1e6da64160c2afd153759c3d035a6876662"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Bite",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_bite.webp",
+        "hash": "SHA256:ed4e20bd313c8ffd65505641f9e117c114f95a0cde770a8d76c281ea4b1fd656"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Confused",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_confused.webp",
+        "hash": "SHA256:4fc5c29b61acc99b95d4f4784a64577574e101133963ea5b251b9a8b286a480c"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Flight",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_L_Fist",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_l_fist.webp",
+        "hash": "SHA256:aeb09b3081d3056d5294d4668382b3193aa93e254dd6e80406d236b73d12f87e"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_L_Point",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_l_point.webp",
+        "hash": "SHA256:df9500c440a6fb4a486b0b00a3bf8aa48ce555f8aa746a6842125dc737f8d077"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_L_relaxed",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_l_relaxed.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_L_toe_Curl.001",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_l_toe_curl001.webp",
+        "hash": "SHA256:de3fa4b84d17a91b2f90f5aa26d773d1f319b3e6db64c4ffe74831623a423a9a"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_L_toe_flat",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_l_toe_flat.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_No_Bite",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_no_bite.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Nose_Extended",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Nose_In",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_R_fist",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_r_fist.webp",
+        "hash": "SHA256:93053e4f1727594f94d6ef42eb0dcb8201c26ae9fe4d1de7207b98b88adb24d2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_R_point",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_r_point.webp",
+        "hash": "SHA256:eae1681bea43c02f6bb36d01fec0d298d5fe6fa2bccb74f74e57be68ceecf364"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_R_relaxed.001",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_r_relaxed001.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_R_toe_Curl",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_r_toe_curl.webp",
+        "hash": "SHA256:e4c24c8f64899cb98133f8e26358e805a42f3602014254ca80fb0a7db09335c6"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_R_toe_flat",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_r_toe_flat.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Rest",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_rest.webp",
+        "hash": "SHA256:70e9c9d6e927bc48020b7feefef0b8b37182544d66db956186964da76317fb6c"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_resting",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_resting.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Standard",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Standing_No_Flap",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_T_Standard",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_t_standard.webp",
+        "hash": "SHA256:db80a442fb117e3ffac5a837433f054a728daaa2b4ef57efb5ca6633905b37d5"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_Worried",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/p_worried.webp",
+        "hash": "SHA256:5462a3b4cf61dd63148a25e85fa5d05e6feab3915356158c8159ebfccca2efa3"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Fist",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/right_fist.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Point",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/right_point.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Relaxed",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/right_relaxed.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Relaxed.001",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/right_relaxed001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Right_Thumbs Up.001",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/right_thumbs-up001.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Standard_T_Pose",
+      "id_type": "ACTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Action/standard_t_pose.webp",
+        "hash": "SHA256:ee487adbc7992260610e44066dfef83052b9a65b6b9034d5f70e9d83cd297c03"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "properties": [
+          {
+            "name": "is_single_frame",
+            "type": "IDP_INT",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Rigs",
+      "id_type": "COLLECTION",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "TLS_RIGS4PRODUCTION_v1_thumbnails/Collection/rigs.webp",
+        "hash": "SHA256:dfa793a5f081b80d11d7a8522cf064e15a851ade0a1a61792477880ad3b4141e"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88"
+      }
+    },
+    {
+      "name": "Smooth by Angle",
+      "id_type": "NODETREE",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.001",
+      "id_type": "NODETREE",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smooth by Angle.003",
+      "id_type": "NODETREE",
+      "files": [
+        "TLS_RIGS4PRODUCTION_v1.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "8785899e-8f7b-4d91-9f00-594024aa6c88",
+        "description": "Set the sharpness of mesh edges based on the angle between the neighboring faces",
+        "license": "CC0 - Public Domain",
+        "copyright": "Blender Foundation",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "inputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              },
+              {
+                "name": "Angle",
+                "type": "IDP_STRING",
+                "value": "NodeSocketFloat"
+              },
+              {
+                "name": "Ignore Sharpness",
+                "type": "IDP_STRING",
+                "value": "NodeSocketBool"
+              }
+            ]
+          },
+          {
+            "name": "outputs",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "Mesh",
+                "type": "IDP_STRING",
+                "value": "NodeSocketGeometry"
+              }
+            ]
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 2112
+          },
+          {
+            "name": "node_tool_idname",
+            "type": "IDP_STRING",
+            "value": "geometry.smooth_by_angle"
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Input_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Input_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Maximum face angle for smooth edges"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.5235987901687622
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ignore Sharpness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Mesh",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketGeometry"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Output_2",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Mesh"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 10
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "files": [
@@ -3886,6 +5755,12 @@
       "size_in_bytes": 13617474,
       "hash": "SHA256:2386acde9d784d8bebd13594f6a4c42480cd120b10578b4f2141d14dfd288bb8",
       "blender_version": "5.2.44"
+    },
+    {
+      "path": "TLS_RIGS4PRODUCTION_v1.blend",
+      "size_in_bytes": 40313222,
+      "hash": "SHA256:a23b6a6c2688ed7ae7f60ba96fd0091397dc0a6b07ae6f6f4bbe69ecb738243b",
+      "blender_version": "5.2.45"
     }
   ]
 }
