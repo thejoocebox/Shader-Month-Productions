@@ -7,8 +7,9 @@
 VERSION 1
 
 c8211589-62b6-46d4-a0f3-e597188cd1dd:Characters:Characters
-97c8cce6-6a0e-47d8-a33e-7498502fd568:Characters/Frog:Characters-Frog
-839f580b-9f31-4e6b-8f99-c9a0181fdcf5:Characters/FrogOld:Characters-FrogOld
+8785899e-8f7b-4d91-9f00-594024aa6c88:Characters/CharactersREAL:Characters-CharactersREAL
+97c8cce6-6a0e-47d8-a33e-7498502fd568:Characters/FrogOLDIGNORE:Characters-FrogOLDIGNORE
+839f580b-9f31-4e6b-8f99-c9a0181fdcf5:Characters/FrogOldIGNORE:Characters-FrogOldIGNORE
 aac605ff-f445-40ef-867f-30de5eb406a8:Characters/PoseLibrary??:Characters-PoseLibrary??
 1a89b885-62f4-4eef-bba9-e1820cc7e52f:Meshes:Meshes
 6728b6a1-196d-4638-9a7f-7a9c714a4f6b:Meshes:Meshes

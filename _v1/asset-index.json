@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 133723804,
+  "asset_size_bytes": 133721663,
   "asset_count": 154,
   "file_count": 21,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:bf1f52d0f0e139efe7248f230440c134be716eed3067053e8b47449beb48c92b"
+      "hash": "SHA256:b9481745e1dc4998ddd50f53dfb6e795342b37d15e1b8f8ced39864f853c57a5"
     }
   ],
   "catalogs": [
@@ -23,27 +23,6 @@
         "8785899e-8f7b-4d91-9f00-594024aa6c88"
       ],
       "simple_name": "Characters-CharactersREAL"
-    },
-    {
-      "path": "Characters/FrogOLDIGNORE",
-      "uuids": [
-        "97c8cce6-6a0e-47d8-a33e-7498502fd568"
-      ],
-      "simple_name": "Characters-FrogOLDIGNORE"
-    },
-    {
-      "path": "Characters/FrogOldIGNORE",
-      "uuids": [
-        "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
-      ],
-      "simple_name": "Characters-FrogOldIGNORE"
-    },
-    {
-      "path": "Characters/PoseLibrary??",
-      "uuids": [
-        "aac605ff-f445-40ef-867f-30de5eb406a8"
-      ],
-      "simple_name": "Characters-PoseLibrary??"
     },
     {
       "path": "Meshes",
@@ -80,6 +59,34 @@
         "4b7d914f-0c1a-45f9-85a1-462be03a9b6d"
       ],
       "simple_name": "Non Frog Kitbash Assets-Walls"
+    },
+    {
+      "path": "Old",
+      "uuids": [
+        "169a2773-75fd-4013-89ff-73b0b5062584"
+      ],
+      "simple_name": "Old"
+    },
+    {
+      "path": "Old/FrogOLDIGNORE",
+      "uuids": [
+        "97c8cce6-6a0e-47d8-a33e-7498502fd568"
+      ],
+      "simple_name": "Old-FrogOLDIGNORE"
+    },
+    {
+      "path": "Old/FrogOldIGNORE",
+      "uuids": [
+        "839f580b-9f31-4e6b-8f99-c9a0181fdcf5"
+      ],
+      "simple_name": "Old-FrogOldIGNORE"
+    },
+    {
+      "path": "Old/PoseLibraryOld",
+      "uuids": [
+        "aac605ff-f445-40ef-867f-30de5eb406a8"
+      ],
+      "simple_name": "Old-PoseLibraryOld"
     }
   ]
 }

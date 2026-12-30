@@ -5758,8 +5758,8 @@
     },
     {
       "path": "TLS_RIGS4PRODUCTION_v1.blend",
-      "size_in_bytes": 40313222,
-      "hash": "SHA256:a23b6a6c2688ed7ae7f60ba96fd0091397dc0a6b07ae6f6f4bbe69ecb738243b",
+      "size_in_bytes": 40311081,
+      "hash": "SHA256:1a697c61762a1e7ef7a9217e6fe99e450a90b87c543fa99704813e746f5ca857",
       "blender_version": "5.2.45"
     }
   ]
